@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Илья Ранецки</title>
+  <meta name="description" content="Сайт-визитка (CV) — Entry Data Analyst (Big Data track)" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">
+        <span class="dot"></span>
+        <b id="navName">Илья Ранецки (Ilia Ranetchi)</b>
+        <span class="nav-role" id="navRole">ENTRY DATA ANALYST</span>
+      </div>
+
+      <div class="links">
+        <a class="chip" href="#about" data-i18n="nav_about">Обо мне</a>
+        <a class="chip" href="#skills" data-i18n="nav_skills">Навыки</a>
+        <a class="chip" href="#projects" data-i18n="nav_project">Проект</a>
+        <a class="chip" href="#learning" data-i18n="nav_learning">Учусь</a>
+        <a class="chip" href="#contact" data-i18n="nav_contact">Контакты</a>
+        <button class="chip btnlang" id="langBtn" type="button">EN</button>
+      </div>
+    </div>
+
+    <header>
+      <div class="card hero" id="about">
+        <span class="kicker" data-i18n="kicker">📍 Кишинев • 🧑‍💻 Trainee / Entry • 📊 Data Analysis</span>
+
+        <h1 id="nameH1">Илья Ранецки</h1>
+
+        <p class="role" data-i18n="roleLine">
+          Trainee / Junior Data Analyst (Big Data track) • SQL • Python • PySpark
+        </p>
+
+        <p class="summary" data-i18n="summary">
+          Начинающий аналитик данных. Умею чистить и исследовать данные, писать SQL-запросы,
+          строить простые витрины/агрегации и оформлять выводы в понятный отчёт.
+          Интерес: Big Data инструменты (PySpark) и аккуратные метрики.
+        </p>
+
+        <div class="badges" aria-label="Highlights">
+          <div class="badge">
+            <b>PROJECTS</b>
+            <strong>1+</strong>
+            <em data-i18n="badge_projects">pet / учебные</em>
+          </div>
+          <div class="badge">
+            <b>TOOLS</b>
+            <strong>SQL + Python</strong>
+            <em data-i18n="badge_tools">основа аналитики</em>
+          </div>
+          <div class="badge">
+            <b>BIG DATA</b>
+            <strong>PySpark</strong>
+            <em data-i18n="badge_bigdata">практика в ноутбуке</em>
+          </div>
+        </div>
+
+        <div class="cta">
+          <a class="btn primary" href="#contact" data-i18n="btn_contact">Связаться</a>
+          <a class="btn pdf" href="#" onclick="downloadPDF(); return false;" data-i18n="btn_pdf">Скачать PDF</a>
+          <a class="btn" href="https://github.com/Ilia20062" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+
+      <aside class="card aside">
+        <div class="avatar">
+            <img
+              src="avatar.png"
+              alt="Илья Ранецки"
+              loading="lazy"
+            />
+          </div>
+          
+        <div class="aside-title" data-i18n="contactsTitle">Контакты</div>
+
+        <div class="meta">
+          <div class="row">
+            <div>
+              <small>EMAIL</small>
+              <span><a href="mailto:ilia.ranetchi@gmail.com">ilia.ranetchi@gmail.com</a></span>
+            </div>
+            <span>✉️</span>
+          </div>
+
+          <div class="row">
+            <div>
+              <small>TELEGRAM</small>
+              <span><a href="https://t.me/ilianononono" target="_blank" rel="noreferrer">@ilianononono</a></span>
+            </div>
+            <span>💬</span>
+          </div>
+
+          <div class="row">
+            <div>
+              <small>LOCATION</small>
+              <span data-i18n="locationLine">Chisinau</span>
+            </div>
+            <span>📍</span>
+          </div>
+        </div>
+      </aside>
+    </header>
+
+    <main>
+      <section class="card" id="skills">
+        <h2 data-i18n="skillsTitle">Навыки (под trainee / junior)</h2>
+
+        <div class="tags">
+          <span class="tag">SQL (SELECT, JOIN, GROUP BY)</span>
+          <span class="tag">Python (pandas, numpy)</span>
+          <span class="tag">PySpark (DataFrame API)</span>
+          <span class="tag">EDA</span>
+          <span class="tag">Data Cleaning</span>
+          <span class="tag">Aggregation</span>
+          <span class="tag">Basic Statistics</span>
+          <span class="tag">Visualization (matplotlib)</span>
+          <span class="tag">Git / GitHub</span>
+          <span class="tag">Jupyter Notebook</span>
+        </div>
+
+        <div class="sep"></div>
+
+        <div class="list">
+          <div class="item">
+            <b data-i18n="canDoTitle">Что уже умею</b>
+            <div class="sub" data-i18n="canDoText">
+              загружать данные, чистить, делать группировки/метрики, искать инсайты, оформлять выводы.
+            </div>
+          </div>
+
+          <div class="item">
+            <b data-i18n="formatTitle">Как оформляю результат</b>
+            <div class="sub" data-i18n="formatText">
+              короткое описание задачи → шаги анализа → таблицы/графики → выводы и следующий шаг.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="learning">
+        <h2 data-i18n="learningTitle">Сейчас изучаю</h2>
+
+        <div class="list">
+          <div class="item">
+            <b data-i18n="learn1Title">Big Data практика</b>
+            <div class="sub" data-i18n="learn1Text">
+              Spark: partitioning, parquet, оптимизация простых джобов (без “сеньорских” обещаний).
+            </div>
+          </div>
+
+          <div class="item">
+            <b data-i18n="learn2Title">SQL глубже</b>
+            <div class="sub" data-i18n="learn2Text">
+              оконные функции, CTE, оптимизация запросов, основы моделирования витрин.
+            </div>
+          </div>
+
+          <div class="item">
+            <b data-i18n="learn3Title">BI / дашборды</b>
+            <div class="sub" data-i18n="learn3Text">
+              Power BI / Tableau (на уровне учебных проектов) — базовые графики и метрики.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card projects" id="projects">
+        <div class="projects-head">
+          <h2 class="projects-title" data-i18n="projectTitle">Проект</h2>
+          <div class="projects-sub" data-i18n="projectSubtitle">
+            Один сильный pet-проект лучше, чем 10 “пустых”. Ниже — твой PySpark notebook.
+          </div>
+        </div>
+
+        <div class="projects-body">
+          <div class="grid">
+            <div class="p p-wide">
+              <div class="top">
+                <b data-i18n="repoTitle">PySpark E-commerce Events — Fundamental Data Analysis</b>
+                <a class="link" href="https://github.com/Ilia20062" target="_blank" rel="noreferrer">github.com/Ilia20062</a>
+              </div>
+
+              <div class="sub" data-i18n="repoStack">Jupyter Notebook • PySpark • Aggregations • Insights</div>
+
+              <div class="ptext" data-i18n="repoDesc">
+                This repository contains a Jupyter notebook demonstrating fundamental data analysis operations using PySpark.
+                It processes a sample e-commerce event dataset (own dataset) to extract meaningful insights.
+              </div>
+
+              <div class="sep"></div>
+
+              <div class="list">
+                <div class="item">
+                  <b data-i18n="doneTitle">Что сделал</b>
+                  <div class="sub" data-i18n="doneText">
+                    загрузка и подготовка датасета → фильтрация/очистка → агрегации по событиям/пользователям/товарам →
+                    расчёт базовых метрик и выводов.
+                  </div>
+                </div>
+
+                <div class="item">
+                  <b data-i18n="insightsTitle">Какие инсайты можно показать</b>
+                  <div class="sub" data-i18n="insightsText">
+                    топ-события, конверсия по шагам, популярные товары/категории, повторные визиты,
+                    пики активности по времени (если есть timestamp).
+                  </div>
+                </div>
+              </div>
+
+              <div class="mini">
+                <span class="pill">PySpark DF API</span>
+                <span class="pill">groupBy</span>
+                <span class="pill">joins</span>
+                <span class="pill">metrics</span>
+                <span class="pill">notebook</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="contact" style="grid-column:1/-1;">
+        <h2 data-i18n="contactTitle">Контакты</h2>
+
+        <div class="list">
+          <div class="item">
+            <b data-i18n="emailTitle">Почта</b>
+            <div class="sub"><a href="mailto:ttpoqpecnohaji@gmail.com">ttpoqpecnohaji@gmail.com</a></div>
+          </div>
+
+          <div class="item">
+            <b>Telegram</b>
+            <div class="sub"><a href="https://t.me/ilianononono" target="_blank" rel="noreferrer">@ilianononono</a></div>
+          </div>
+
+          <div class="item">
+            <b>GitHub</b>
+            <div class="sub"><a href="https://github.com/Ilia20062" target="_blank" rel="noreferrer">github.com/Ilia20062</a></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> • <span data-i18n="footerText">Entry Data Analyst • CV site</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
